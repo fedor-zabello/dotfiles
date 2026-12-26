@@ -6,7 +6,7 @@ return {
     "nvim-tree/nvim-web-devicons", -- not strictly required, but recommended
     "MunifTanjim/nui.nvim",
   },
-  lazy = false, -- neo-tree will lazily load itself
+  lazy = false,
   config = function()
     require("neo-tree").setup({
       commands = {
@@ -26,6 +26,6 @@ return {
         },
       },
     })
-    vim.keymap.set('n', '<C-n>', ':Neotree filesystem<CR>', {})
-  end
+    vim.keymap.set("n", "<C-n>", ":Neotree filesystem<CR>", { desc = "Toggle file explorer" })
+  end,
 }
